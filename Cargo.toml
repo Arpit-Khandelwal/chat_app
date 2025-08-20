@@ -1,0 +1,6 @@
+[workspace]
+
+members = [ "api_client",
+    "echo_app",
+    "api_client"
+, "ai_client"]
